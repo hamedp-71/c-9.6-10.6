@@ -399,7 +399,7 @@ proxy-groups:
   - name: "🚀 انتخاب خودکار (بهترین)"
     type: url-test
     url: "http://www.gstatic.com/generate_204"
-    interval: 240
+    interval: 300
     timeout: 5000
     max-failed-times: 2
     tolerance: 50
